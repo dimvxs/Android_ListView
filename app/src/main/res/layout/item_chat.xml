@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="80dp"
+    android:padding="8dp">
+
+    <!-- Аватар -->
+    <ImageView
+        android:id="@+id/avatar"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_alignParentStart="true"
+        android:layout_centerVertical="true"
+        android:scaleType="centerCrop"
+        android:src="@drawable/avatar_placeholder"
+        android:background="@drawable/circle_background" />
+
+    <!-- Имя собеседника -->
+    <TextView
+        android:id="@+id/name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toEndOf="@id/avatar"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="8dp"
+        android:text="Имя чата"
+        android:textStyle="bold"
+        android:textSize="16sp" />
+
+    <!-- Время последнего сообщения -->
+    <TextView
+        android:id="@+id/time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentTop="true"
+        android:text="14:35"
+        android:textSize="12sp"
+        android:textColor="#888888" />
+
+    <!-- Последнее сообщение -->
+    <TextView
+        android:id="@+id/last_message"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/name"
+        android:layout_toEndOf="@id/avatar"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="4dp"
+        android:text="Последнее сообщение"
+        android:textSize="14sp"
+        android:textColor="#888888" />
+
+    <!-- Непрочитанные сообщения -->
+    <TextView
+        android:id="@+id/unread_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_below="@id/time"
+        android:layout_marginTop="8dp"
+        android:padding="6dp"
+        android:background="@drawable/circle_blue"
+        android:textColor="#ffffff"
+        android:textSize="12sp"
+        android:visibility="gone" />
+
+    <!-- Галочки статуса -->
+    <ImageView
+        android:id="@+id/message_status"
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        android:layout_alignBottom="@id/last_message"
+        android:layout_toEndOf="@id/last_message"
+        android:layout_marginStart="4dp"
+        android:src="@drawable/ic_check"
+        android:visibility="gone" />
+
+</RelativeLayout>
